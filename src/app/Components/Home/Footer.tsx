@@ -50,14 +50,14 @@ function InstaIcon() {
 function MyAcount() {
   return (
     <div>
-      <h3 className="text-sm md:text-base font-bold mb-1 text-main-secondary">
+      <h3 className="text-sm md:text-base font-bold mb-1 text-main-primary">
         My Account
       </h3>
       <nav className="flex flex-col gap-1">
-        <Link href={"/"} className="text-xs text-main-background">
+        <Link href={"/"} className="text-xs text-text-secondary">
           Order List
         </Link>
-        <Link href={"/"} className="text-xs text-main-background">
+        <Link href={"/"} className="text-xs text-text-secondary">
           Wishlist
         </Link>
       </nav>
@@ -67,17 +67,17 @@ function MyAcount() {
 function CustomerCare() {
   return (
     <div>
-      <h3 className="text-sm md:text-base font-bold mb-1 text-main-secondary">
+      <h3 className="text-sm md:text-base font-bold mb-1 text-main-primary">
         Customer Care
       </h3>
       <nav className="flex flex-col gap-1">
-        <Link href={"/"} className="text-xs text-main-background">
+        <Link href={"/"} className="text-xs text-text-secondary">
           Customer Support
         </Link>
-        <Link href={"/"} className="text-xs text-main-background">
+        <Link href={"/"} className="text-xs text-text-secondary">
           Contact Us
         </Link>
-        <Link href={"/"} className="text-xs text-main-background">
+        <Link href={"/"} className="text-xs text-text-secondary">
           About Us
         </Link>
       </nav>
