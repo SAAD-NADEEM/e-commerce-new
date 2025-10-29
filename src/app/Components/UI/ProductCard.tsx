@@ -4,8 +4,9 @@ import { HeartIcon } from "lucide-react";
 import Image from "next/image";
 import ButtonSecondary from "./ButtonSecondary";
 import { Best_sellers_type } from "@/app/Utils/interfaces";
+import Link from "next/link";
 
-function ProductCard({data}: {data: Best_sellers_type}) {
+function ProductCard({ data }: { data: Best_sellers_type }) {
   return (
     <div className="overflow-hidden flex flex-col border-1 md:border-2 border-main-primary">
       <header className="flex items-center justify-between pl-3 pr-1">
@@ -27,11 +28,13 @@ function ProductCard({data}: {data: Best_sellers_type}) {
         />
       </div>
       <footer className="p-3 space-y-3">
-        <h1 className="text-2xl md:text-3xl leading-6 md:leading-7 line-clamp-1 tracking-tighter text-text-primary">
-          {data.name}
-        </h1>
+        <Link href={`/${data._id}`}>
+          <h1 className="text-2xl md:text-3xl leading-6 md:leading-7 line-clamp-1 tracking-tighter text-text-primary">
+            {data.name}
+          </h1>
+        </Link>
         <p className="text-sm text-text-secondary line-clamp-2">
-{data.details}
+          {data.details}
         </p>
         <div className="w-2/4">
           <ButtonSecondary>Add to Card</ButtonSecondary>

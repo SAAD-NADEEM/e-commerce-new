@@ -18,7 +18,7 @@ function ProductCarousel({data} :{data: Best_sellers_type[]}) {
     >
       <CarouselContent>
         {data?.map((d, _) => (
-          <CarouselItem key={d._id} className="basis-[70%] sm:basis-[45%] md:basis-[20%]">
+          <CarouselItem key={d._id} className="basis-[70%] sm:basis-[45%] md:basis-[40%] lg:basis-[30%] xl:basis-[20%]">
             <ProductCard data={d}/>
           </CarouselItem>
         ))}

@@ -3,7 +3,6 @@ import ProductDetailsCard from "@/app/Components/Home/ProductDetailsCard";
 import { product_details } from "@/app/Utils/fetch_products";
 
 
-
 async function page({
   params,
 }: {

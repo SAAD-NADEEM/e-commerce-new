@@ -35,45 +35,34 @@ function LilstOfLinks() {
 }
 
 function IconsBorder({ children }: { children: React.ReactNode }) {
-  return <div className="bg-main-secondary p-2 rounded-full border-1 border-text-secondary">{children}</div>;
+  return (
+    <div className="bg-main-secondary p-2 rounded-full border-1 border-text-secondary">
+      {children}
+    </div>
+  );
 }
 
 function Header() {
   return (
     <header className="bg-main-foreground">
-      <div className="max-w-[1440px] mx-auto flex flex-row p-3 md:p-4 justify-between">
+      <div className="max-w-[1440px] mx-auto flex flex-row p-3 md:p-4 justify-between items-center">
         {/* ---------- Menu Icon ----------  */}
         <div className="md:hidden">
           <Sheet>
-            <SheetTrigger>
-              <MenuIcon />
+            <SheetTrigger className="flex items-center">
+              <MenuIcon/>
             </SheetTrigger>
             <SheetContent side="left">
               <SheetHeader>
                 <SheetTitle className="text-main-background bg-main-primary text-2xl font-medium p-3">
                   Menu
                 </SheetTitle>
-                <SheetDescription>
-                  {/* ---------- menu items ----------  */}
-                  <div className="p-3 space-y-3">
-                    <li className="flex gap-1">
-                      <SearchIcon className="h-4 w-4" />
-                      <Link href={"/"} className="font-medium leading-4">
-                        Search
-                      </Link>
-                    </li>
-
-                    <li className="flex gap-1">
-                      <User2Icon className="h-4 w-4" />
-                      <Link href={"/"} className="font-medium leading-4">
-                        Account
-                      </Link>
-                    </li>
-
-                    <LilstOfLinks />
-                  </div>
-                </SheetDescription>
+                <SheetDescription></SheetDescription>
               </SheetHeader>
+              {/* ---------- menu items ----------  */}
+              <div className="p-3 pt-0 space-y-3">
+                <LilstOfLinks />
+              </div>
             </SheetContent>
           </Sheet>
         </div>
@@ -90,11 +79,11 @@ function Header() {
         <div className="flex gap-4 items-center">
           {/* Search Icon */}
           <IconsBorder>
-            <SearchIcon strokeWidth={1.5} className="md:flex hidden" />
+            <SearchIcon strokeWidth={1.5} />
           </IconsBorder>
           {/* User icon */}
           <IconsBorder>
-            <User2Icon strokeWidth={1.5} className="md:flex hidden" />
+            <User2Icon strokeWidth={1.5} />
           </IconsBorder>
           {/* Cart icon */}
           <IconsBorder>
